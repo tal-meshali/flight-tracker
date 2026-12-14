@@ -8,11 +8,11 @@
     "currency": "ILS",
     "verdict": "BUY",
     "confidence": 95,
-    "p_cheaper_later": 0.146,
+    "p_cheaper_later": 0.13325,
     "target_price": 1012,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "15% chance of a fare at least 5% cheaper before 2026-12-31.",
+      "13% chance of a fare at least 5% cheaper before 2026-12-31.",
       "Price is at or below Google's typical low (1,100).",
       "Lower than 17% of the 69 daily prices seen for this trip in the last 90 days."
     ]
@@ -22,17 +22,17 @@
     "destination": "Amsterdam",
     "depart": "2027-01-21",
     "return": "2027-01-25",
-    "price": 1167.0,
+    "price": 1164.0,
     "currency": "ILS",
     "verdict": "BUY",
     "confidence": 87,
-    "p_cheaper_later": 0.1275,
-    "target_price": 1109,
-    "best_day": "2026-12-13",
+    "p_cheaper_later": 0.13225,
+    "target_price": 1106,
+    "best_day": "2026-12-14",
     "reasons": [
       "13% chance of a fare at least 5% cheaper before 2027-01-07.",
-      "Price is in the cheapest quarter of Google's typical range (1,100-1,500).",
-      "Lower than 11% of the 64 daily prices seen for this trip in the last 90 days.",
+      "Price is in the cheapest quarter of Google's typical range (1,100-1,550).",
+      "Lower than 15% of the 65 daily prices seen for this trip in the last 90 days.",
       "Trend over the last 3 weeks: +4.3% per week."
     ]
   },
@@ -44,12 +44,12 @@
     "price": 1065.0,
     "currency": "ILS",
     "verdict": "WATCH",
-    "confidence": 57,
-    "p_cheaper_later": 0.5725,
+    "confidence": 58,
+    "p_cheaper_later": 0.5755,
     "target_price": 1012,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "57% chance of a fare at least 5% cheaper before 2027-02-18.",
+      "58% chance of a fare at least 5% cheaper before 2027-02-18.",
       "Price is in the cheapest quarter of Google's typical range (1,050-1,700).",
       "Lower than 20% of the 69 daily prices seen for this trip in the last 90 days."
     ]
@@ -62,14 +62,14 @@
     "price": 1057.0,
     "currency": "ILS",
     "verdict": "WATCH",
-    "confidence": 52,
-    "p_cheaper_later": 0.484,
+    "confidence": 50,
+    "p_cheaper_later": 0.497,
     "target_price": 1004,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "48% chance of a fare at least 5% cheaper before 2027-02-25.",
+      "50% chance of a fare at least 5% cheaper before 2027-02-25.",
       "Price is in the cheapest quarter of Google's typical range (1,050-1,750).",
-      "Lower than 36% of the 64 daily prices seen for this trip in the last 90 days."
+      "Lower than 37% of the 65 daily prices seen for this trip in the last 90 days."
     ]
   },
   {
@@ -80,14 +80,14 @@
     "price": 1038.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 74,
-    "p_cheaper_later": 0.2615,
+    "confidence": 78,
+    "p_cheaper_later": 0.2175,
     "target_price": 986,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "26% chance of a fare at least 5% cheaper before 2026-12-31.",
+      "22% chance of a fare at least 5% cheaper before 2026-12-31.",
       "Lower than 62% of the 69 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: +4.8% per week."
+      "Trend over the last 3 weeks: +8.1% per week."
     ]
   },
   {
@@ -95,18 +95,18 @@
     "destination": "Barcelona",
     "depart": "2027-01-21",
     "return": "2027-01-25",
-    "price": 1014.0,
+    "price": 1027.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 69,
-    "p_cheaper_later": 0.31325,
-    "target_price": 963,
-    "best_day": "2026-12-13",
+    "confidence": 63,
+    "p_cheaper_later": 0.36625,
+    "target_price": 976,
+    "best_day": "2026-12-15",
     "reasons": [
-      "31% chance of a fare at least 5% cheaper before 2027-01-07.",
-      "Price is in the cheapest quarter of Google's typical range (960-1,200).",
-      "Lower than 77% of the 64 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: +4.1% per week."
+      "37% chance of a fare at least 5% cheaper before 2027-01-07.",
+      "Price is in the cheapest quarter of Google's typical range (960-1,250).",
+      "Lower than 65% of the 65 daily prices seen for this trip in the last 90 days.",
+      "Trend over the last 3 weeks: +5.5% per week."
     ]
   },
   {
@@ -117,14 +117,14 @@
     "price": 1120.0,
     "currency": "ILS",
     "verdict": "WAIT",
-    "confidence": 73,
-    "p_cheaper_later": 0.727,
+    "confidence": 69,
+    "p_cheaper_later": 0.6935,
     "target_price": 1064,
     "best_day": "2027-01-17",
     "reasons": [
-      "73% chance of a fare at least 5% cheaper before 2027-02-18.",
+      "69% chance of a fare at least 5% cheaper before 2027-02-18.",
       "Lower than 7% of the 69 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: +6.0% per week.",
+      "Trend over the last 3 weeks: +8.6% per week.",
       "Expected cheapest around 2027-01-17; buy right away if it drops to 1,064 or less."
     ]
   },
@@ -133,18 +133,18 @@
     "destination": "Barcelona",
     "depart": "2027-03-11",
     "return": "2027-03-15",
-    "price": 1126.0,
+    "price": 1130.0,
     "currency": "ILS",
     "verdict": "WAIT",
-    "confidence": 69,
-    "p_cheaper_later": 0.686,
-    "target_price": 1070,
+    "confidence": 70,
+    "p_cheaper_later": 0.695,
+    "target_price": 1074,
     "best_day": "2027-01-24",
     "reasons": [
-      "69% chance of a fare at least 5% cheaper before 2027-02-25.",
-      "Lower than 30% of the 64 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: +7.8% per week.",
-      "Expected cheapest around 2027-01-24; buy right away if it drops to 1,070 or less."
+      "70% chance of a fare at least 5% cheaper before 2027-02-25.",
+      "Lower than 28% of the 65 daily prices seen for this trip in the last 90 days.",
+      "Trend over the last 3 weeks: +9.7% per week.",
+      "Expected cheapest around 2027-01-24; buy right away if it drops to 1,074 or less."
     ]
   },
   {
@@ -155,12 +155,12 @@
     "price": 915.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 77,
-    "p_cheaper_later": 0.3775,
+    "confidence": 79,
+    "p_cheaper_later": 0.3565,
     "target_price": 869,
-    "best_day": "2026-12-14",
+    "best_day": "2026-12-15",
     "reasons": [
-      "38% chance of a fare at least 5% cheaper before 2026-12-31.",
+      "36% chance of a fare at least 5% cheaper before 2026-12-31.",
       "Price is at or below Google's typical low (930).",
       "Lower than 10% of the 69 daily prices seen for this trip in the last 90 days."
     ]
@@ -170,17 +170,17 @@
     "destination": "Brussels",
     "depart": "2027-01-21",
     "return": "2027-01-25",
-    "price": 918.0,
+    "price": 921.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 69,
-    "p_cheaper_later": 0.464,
-    "target_price": 872,
-    "best_day": "2026-12-13",
+    "confidence": 67,
+    "p_cheaper_later": 0.4795,
+    "target_price": 875,
+    "best_day": "2026-12-15",
     "reasons": [
-      "46% chance of a fare at least 5% cheaper before 2027-01-07.",
-      "Price is at or below Google's typical low (940).",
-      "Lower than 11% of the 64 daily prices seen for this trip in the last 90 days."
+      "48% chance of a fare at least 5% cheaper before 2027-01-07.",
+      "Price is at or below Google's typical low (930).",
+      "Lower than 8% of the 65 daily prices seen for this trip in the last 90 days."
     ]
   },
   {
@@ -192,11 +192,11 @@
     "currency": "ILS",
     "verdict": "WATCH",
     "confidence": 60,
-    "p_cheaper_later": 0.551,
+    "p_cheaper_later": 0.555,
     "target_price": 904,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "55% chance of a fare at least 5% cheaper before 2027-02-18.",
+      "56% chance of a fare at least 5% cheaper before 2027-02-18.",
       "Price is at or below Google's typical low (960).",
       "Lower than 20% of the 69 daily prices seen for this trip in the last 90 days."
     ]
@@ -206,17 +206,17 @@
     "destination": "Brussels",
     "depart": "2027-03-11",
     "return": "2027-03-15",
-    "price": 863.0,
+    "price": 862.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 63,
-    "p_cheaper_later": 0.5195,
-    "target_price": 820,
-    "best_day": "2026-12-13",
+    "confidence": 61,
+    "p_cheaper_later": 0.53775,
+    "target_price": 819,
+    "best_day": "2026-12-14",
     "reasons": [
-      "52% chance of a fare at least 5% cheaper before 2027-02-25.",
+      "54% chance of a fare at least 5% cheaper before 2027-02-25.",
       "Price is at or below Google's typical low (960).",
-      "Lower than 45% of the 64 daily prices seen for this trip in the last 90 days."
+      "Lower than 49% of the 65 daily prices seen for this trip in the last 90 days."
     ]
   },
   {
@@ -227,16 +227,16 @@
     "price": 361.0,
     "currency": "ILS",
     "verdict": "WATCH",
-    "confidence": 55,
-    "p_cheaper_later": 0.7025,
+    "confidence": 54,
+    "p_cheaper_later": 0.60675,
     "target_price": 343,
-    "best_day": "2026-12-23",
+    "best_day": "2026-12-20",
     "reasons": [
-      "70% chance of a fare at least 5% cheaper before 2026-12-31.",
+      "61% chance of a fare at least 5% cheaper before 2026-12-31.",
       "Price is at or below Google's typical low (400).",
       "Lower than 97% of the 69 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: -4.9% per week.",
-      "Expected cheapest around 2026-12-23; buy right away if it drops to 343 or less."
+      "Trend over the last 3 weeks: -5.2% per week.",
+      "Expected cheapest around 2026-12-20; buy right away if it drops to 343 or less."
     ]
   },
   {
@@ -244,19 +244,20 @@
     "destination": "Rome",
     "depart": "2027-01-21",
     "return": "2027-01-25",
-    "price": 368.0,
+    "price": 402.0,
     "currency": "ILS",
     "verdict": "WAIT",
-    "confidence": 72,
-    "p_cheaper_later": 0.867,
-    "target_price": 350,
-    "best_day": "2026-12-29",
+    "confidence": 95,
+    "p_cheaper_later": 0.99975,
+    "target_price": 382,
+    "best_day": "2026-12-21",
     "reasons": [
-      "87% chance of a fare at least 5% cheaper before 2027-01-07.",
-      "Price is at or below Google's typical low (400).",
-      "Lower than 92% of the 64 daily prices seen for this trip in the last 90 days.",
-      "Trend over the last 3 weeks: -4.9% per week.",
-      "Expected cheapest around 2026-12-29; buy right away if it drops to 350 or less."
+      "100% chance of a fare at least 5% cheaper before 2027-01-07.",
+      "Price is in the cheapest quarter of Google's typical range (395-700).",
+      "Lower than 22% of the 65 daily prices seen for this trip in the last 90 days.",
+      "Today's price is above this trip's recent level by 8%, likely a temporary spike.",
+      "Trend over the last 3 weeks: -4.1% per week.",
+      "Expected cheapest around 2026-12-21; buy right away if it drops to 382 or less."
     ]
   },
   {
@@ -267,16 +268,16 @@
     "price": 361.0,
     "currency": "ILS",
     "verdict": "BUY",
-    "confidence": 79,
-    "p_cheaper_later": 0.3645,
+    "confidence": 86,
+    "p_cheaper_later": 0.28525,
     "target_price": 343,
-    "best_day": "2026-12-13",
+    "best_day": "2026-12-14",
     "reasons": [
-      "36% chance of a fare at least 5% cheaper before 2027-02-18.",
+      "29% chance of a fare at least 5% cheaper before 2027-02-18.",
       "Price is at or below Google's typical low (400).",
       "Lower than 97% of the 69 daily prices seen for this trip in the last 90 days.",
       "Today's price is below this trip's recent level by 7%, a dip worth taking.",
-      "Trend over the last 3 weeks: -3.4% per week."
+      "Trend over the last 3 weeks: -3.8% per week."
     ]
   },
   {
@@ -284,15 +285,18 @@
     "destination": "Rome",
     "depart": "2027-03-11",
     "return": "2027-03-15",
-    "price": null,
+    "price": 452.0,
     "currency": "ILS",
-    "verdict": "NO DATA",
-    "confidence": 0,
-    "p_cheaper_later": null,
-    "target_price": null,
-    "best_day": null,
+    "verdict": "WAIT",
+    "confidence": 93,
+    "p_cheaper_later": 0.93325,
+    "target_price": 429,
+    "best_day": "2026-12-15",
     "reasons": [
-      "No price found on the last check."
+      "93% chance of a fare at least 5% cheaper before 2027-02-25.",
+      "Price is in the cheapest quarter of Google's typical range (400-1,100).",
+      "Lower than 3% of the 65 daily prices seen for this trip in the last 90 days.",
+      "Expected cheapest around 2026-12-15; buy right away if it drops to 429 or less."
     ]
   }
 ]
