@@ -239,3 +239,11 @@ observed_at,trip_key,origin,destination,depart,return,label,source,price,currenc
 2026-12-16T00:19:37+00:00,TLV-BRU-2027-03-11-2027-03-15,TLV,BRU,2027-03-11,2027-03-15,watch +12w,google,882.0,ILS,TAROM,1,925,980,1600,low,
 2026-12-16T00:19:40+00:00,TLV-FCO-2027-01-21-2027-01-25,TLV,FCO,2027-01-21,2027-01-25,watch +5w,google,409.0,ILS,Wizz Air,0,235,400,720,typical,
 2026-12-16T00:19:50+00:00,TLV-FCO-2027-03-11-2027-03-15,TLV,FCO,2027-03-11,2027-03-15,watch +12w,google,445.0,ILS,Wizz Air,0,235,410,1100,typical,
+2026-12-16T15:21:34+00:00,TLV-AMS-2027-01-21-2027-01-25,TLV,AMS,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-16T15:21:54+00:00,TLV-AMS-2027-03-11-2027-03-15,TLV,AMS,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-16T15:22:12+00:00,TLV-BCN-2027-01-21-2027-01-25,TLV,BCN,2027-01-21,2027-01-25,watch +5w,google,1028.0,ILS,Bluebird Airways,0,280,970,1250,typical,
+2026-12-16T15:22:18+00:00,TLV-BCN-2027-03-11-2027-03-15,TLV,BCN,2027-03-11,2027-03-15,watch +12w,google,1225.0,ILS,Air Europa,1,1070,940,1550,typical,
+2026-12-16T15:22:31+00:00,TLV-BRU-2027-01-21-2027-01-25,TLV,BRU,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-16T15:22:46+00:00,TLV-BRU-2027-03-11-2027-03-15,TLV,BRU,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-16T15:23:10+00:00,TLV-FCO-2027-01-21-2027-01-25,TLV,FCO,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-16T15:23:29+00:00,TLV-FCO-2027-03-11-2027-03-15,TLV,FCO,2027-03-11,2027-03-15,watch +12w,google,406.0,ILS,Wizz Air,0,235,410,1100,low,
