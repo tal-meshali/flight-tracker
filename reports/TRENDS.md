@@ -42,7 +42,7 @@ Every trip's price divided by its own lowest price (= 100), grouped by weeks bef
 | Amsterdam | 2026-12-31 | 2027-01-04 | 1,258 ILS | 2026-11-26 |
 | Amsterdam | 2027-01-07 | 2027-01-11 | 1,176 ILS | 2026-12-03 |
 | Amsterdam | 2027-01-14 | 2027-01-18 | 1,065 ILS | 2026-12-10 |
-| Amsterdam | 2027-01-21 | 2027-01-25 | 1,214 ILS | 2026-12-16 |
+| Amsterdam | 2027-01-21 | 2027-01-25 | 1,205 ILS | 2026-12-17 |
 | Amsterdam | 2027-02-11 | 2027-02-15 | 1,074 ILS | 2026-11-19 |
 | Amsterdam | 2027-02-18 | 2027-02-22 | 1,017 ILS | 2026-11-26 |
 | Amsterdam | 2027-02-25 | 2027-03-01 | 1,056 ILS | 2026-12-03 |
@@ -62,7 +62,7 @@ Every trip's price divided by its own lowest price (= 100), grouped by weeks bef
 | Brussels | 2026-12-31 | 2027-01-04 | 1,259 ILS | 2026-11-26 |
 | Brussels | 2027-01-07 | 2027-01-11 | 1,005 ILS | 2026-12-03 |
 | Brussels | 2027-01-14 | 2027-01-18 | 915 ILS | 2026-12-10 |
-| Brussels | 2027-01-21 | 2027-01-25 | 932 ILS | 2026-12-16 |
+| Brussels | 2027-01-21 | 2027-01-25 | 924 ILS | 2026-12-17 |
 | Brussels | 2027-02-11 | 2027-02-15 | 883 ILS | 2026-11-19 |
 | Brussels | 2027-02-18 | 2027-02-22 | 859 ILS | 2026-11-26 |
 | Brussels | 2027-02-25 | 2027-03-01 | 943 ILS | 2026-12-03 |

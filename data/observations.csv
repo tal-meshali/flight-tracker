@@ -247,3 +247,11 @@ observed_at,trip_key,origin,destination,depart,return,label,source,price,currenc
 2026-12-16T15:22:46+00:00,TLV-BRU-2027-03-11-2027-03-15,TLV,BRU,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
 2026-12-16T15:23:10+00:00,TLV-FCO-2027-01-21-2027-01-25,TLV,FCO,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
 2026-12-16T15:23:29+00:00,TLV-FCO-2027-03-11-2027-03-15,TLV,FCO,2027-03-11,2027-03-15,watch +12w,google,406.0,ILS,Wizz Air,0,235,410,1100,low,
+2026-12-17T10:56:03+00:00,TLV-AMS-2027-01-21-2027-01-25,TLV,AMS,2027-01-21,2027-01-25,watch +5w,google,1205.0,ILS,KLM,1,385,1100,1550,typical,
+2026-12-17T10:56:08+00:00,TLV-AMS-2027-03-11-2027-03-15,TLV,AMS,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-17T10:56:18+00:00,TLV-BCN-2027-01-21-2027-01-25,TLV,BCN,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-17T10:56:25+00:00,TLV-BCN-2027-03-11-2027-03-15,TLV,BCN,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-17T10:56:38+00:00,TLV-BRU-2027-01-21-2027-01-25,TLV,BRU,2027-01-21,2027-01-25,watch +5w,google,924.0,ILS,LOT,1,540,930,1350,low,
+2026-12-17T10:56:42+00:00,TLV-BRU-2027-03-11-2027-03-15,TLV,BRU,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-17T10:56:52+00:00,TLV-FCO-2027-01-21-2027-01-25,TLV,FCO,2027-01-21,2027-01-25,watch +5w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
+2026-12-17T10:56:58+00:00,TLV-FCO-2027-03-11-2027-03-15,TLV,FCO,2027-03-11,2027-03-15,watch +12w,google,,ILS,,,,,,,Google Flights hasn't returned any results for this query.
